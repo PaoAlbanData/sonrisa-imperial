@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonrisa Imperial · Clínica Dental</title>
+  <meta name="description" content="Sonrisa Imperial, clínica dental. Agenda tu cita en menos de un minuto.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Sonrisa Imperial, inicio">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M6 11l5 4 5-8 5 8 5-4-2 13H8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        </svg>
+        <span>Sonrisa Imperial</span>
+      </a>
+      <a href="#agendar" class="btn btn--ghost">Agendar cita</a>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container hero__inner">
+      <section class="hero__text">
+        <p class="eyebrow">Clínica dental</p>
+        <h1>Tu sonrisa, atendida con calma y precisión.</h1>
+        <figure class="hero__image">
+          <img src="https://images.unsplash.com/photo-1704455306251-b4634215d98f?w=1200&q=80&auto=format&fit=crop"
+               alt="Consultorio dental moderno y luminoso con sillón de atención" width="1200" height="800" loading="eager">
+        </figure>
+        <p class="lead">Reserva tu primera valoración. Te confirmamos la cita por teléfono o correo en menos de 24 horas.</p>
+        <ul class="points">
+          <li>Valoración inicial sin compromiso</li>
+          <li>Especialistas certificados</li>
+          <li>Horarios de lunes a sábado</li>
+        </ul>
+      </section>
+
+      <section class="card" id="agendar" aria-labelledby="form-title">
+        <form id="booking-form" novalidate>
+          <h2 id="form-title">Agenda tu cita</h2>
+
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="servicio">Motivo de la consulta</label>
+            <select id="servicio" name="servicio" required>
+              <option value="" disabled selected>Selecciona una opción</option>
+              <option>Valoración general</option>
+              <option>Limpieza dental</option>
+              <option>Ortodoncia</option>
+              <option>Blanqueamiento</option>
+              <option>Implantes</option>
+              <option>Urgencia / dolor</option>
+            </select>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="fecha">Fecha</label>
+              <input id="fecha" name="fecha" type="date" required>
+            </div>
+            <div class="field">
+              <label for="hora">Hora</label>
+              <select id="hora" name="hora" required>
+                <option value="" disabled selected>--:--</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="error" id="form-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn--primary">Solicitar cita</button>
+          <p class="fineprint">Tus datos solo se usan para confirmar la cita.</p>
+        </form>
+
+        <div class="success" id="booking-success" hidden tabindex="-1">
+          <div class="success__icon" aria-hidden="true">✓</div>
+          <h2>¡Solicitud recibida!</h2>
+          <p id="success-text">Te contactaremos pronto para confirmar tu cita.</p>
+          <button type="button" class="btn btn--ghost" id="new-booking">Agendar otra cita</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Sonrisa Imperial</span>
+      <span>Av. Principal 123 · <a href="tel:+000000000">+00 000 000 000</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
