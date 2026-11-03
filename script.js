@@ -1,5 +1,4 @@
-// Las solicitudes llegan a este correo a través de FormSubmit (formsubmit.co)
-const BOOKING_ENDPOINT = "https://formsubmit.co/ajax/paola.alban.data@gmail.com";
+// Proyecto de demostración: el formulario se valida pero no envía ni guarda ningún dato.
 
 const form = document.getElementById("booking-form");
 const success = document.getElementById("booking-success");
@@ -52,32 +51,18 @@ form.addEventListener("submit", async (e) => {
   const data = Object.fromEntries(new FormData(form));
   const button = form.querySelector('button[type="submit"]');
   button.disabled = true;
-  button.textContent = "Enviando…";
+  button.textContent = "Comprobando…";
 
-  try {
-    const res = await fetch(BOOKING_ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify({
-        _subject: `Nueva cita: ${data.nombre} · ${data.fecha} ${data.hora}`,
-        _template: "table",
-        ...data,
-      }),
-    });
-    const result = await res.json().catch(() => ({}));
-    if (!res.ok || String(result.success) !== "true") throw new Error(result.message);
-  } catch {
-    return showError("No pudimos enviar tu solicitud. Inténtalo de nuevo o llámanos.");
-  } finally {
-    button.disabled = false;
-    button.textContent = "Solicitar cita";
-  }
+  // Simula el tiempo de envío sin mandar nada a ningún servidor.
+  await new Promise((resolve) => setTimeout(resolve, 600));
+  button.disabled = false;
+  button.textContent = "Solicitar cita";
 
   const fecha = new Date(data.fecha + "T00:00").toLocaleDateString("es", {
     weekday: "long", day: "numeric", month: "long",
   });
   document.getElementById("success-text").textContent =
-    `Gracias, ${data.nombre.split(" ")[0]}. Solicitaste ${data.servicio.toLowerCase()} para el ${fecha} a las ${data.hora}. Te contactaremos para confirmar.`;
+    `Gracias, ${data.nombre.split(" ")[0]}. Solicitaste ${data.servicio.toLowerCase()} para el ${fecha} a las ${data.hora}. Es una simulación: no se ha enviado ningún dato ni se ha reservado ninguna cita.`;
 
   form.hidden = true;
   success.hidden = false;

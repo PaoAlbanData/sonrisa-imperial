@@ -3,12 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sonrisa Imperial · Clínica Dental</title>
-  <meta name="description" content="Sonrisa Imperial, clínica dental. Agenda tu cita en menos de un minuto.">
+  <title>Sonrisa Imperial · Demo de clínica dental ficticia</title>
+  <meta name="description" content="Proyecto ficticio de demostración: landing page de una clínica dental inventada para probar un formulario de cita. No se envía ningún dato.">
   <link rel="stylesheet" href="styles.css">
   <script src="/analytics.js" defer></script>
 </head>
 <body>
+  <div class="demo-banner" role="note" aria-label="Aviso de proyecto ficticio">
+    <div class="container demo-banner__inner">
+      <p class="demo-banner__title">Proyecto ficticio de demostración</p>
+      <p class="demo-banner__text">Sonrisa Imperial <strong>no es una clínica real</strong>. Esta web es un ejercicio de portfolio para probar un formulario de cita: <strong>no se envía ningún dato y no se reserva ninguna cita</strong>.</p>
+      <a class="demo-banner__link" href="https://paoalbandata.github.io/">Ver el portfolio de Paola Alban</a>
+    </div>
+  </div>
   <header class="header">
     <div class="container header__inner">
       <a href="#" class="logo" aria-label="Sonrisa Imperial, inicio">
@@ -24,7 +31,7 @@
   <main class="hero">
     <div class="container hero__inner">
       <section class="hero__text">
-        <p class="eyebrow">Clínica dental</p>
+        <p class="eyebrow">Clínica dental · Demo ficticia</p>
         <h1>Tu sonrisa, atendida con calma y precisión.</h1>
         <figure class="hero__image">
           <img src="https://images.unsplash.com/photo-1704455306251-b4634215d98f?w=1200&q=80&auto=format&fit=crop"
@@ -41,6 +48,7 @@
       <section class="card" id="agendar" aria-labelledby="form-title">
         <form id="booking-form" novalidate>
           <h2 id="form-title">Agenda tu cita</h2>
+          <p class="demo-note">Formulario de prueba: los datos no se envían ni se guardan. Puedes usar datos inventados.</p>
 
           <div class="field">
             <label for="nombre">Nombre completo</label>
@@ -95,13 +103,13 @@
           <p class="error" id="form-error" role="alert" hidden></p>
 
           <button type="submit" class="btn btn--primary">Solicitar cita</button>
-          <p class="fineprint">Tus datos solo se usan para confirmar la cita.</p>
+          <p class="fineprint">Simulación: al pulsar el botón no se envía ninguna información.</p>
         </form>
 
         <div class="success" id="booking-success" hidden tabindex="-1">
           <div class="success__icon" aria-hidden="true">✓</div>
-          <h2>¡Solicitud recibida!</h2>
-          <p id="success-text">Te contactaremos pronto para confirmar tu cita.</p>
+          <h2>Prueba completada</h2>
+          <p id="success-text">Esta es una simulación: no se ha enviado ninguna solicitud ni se ha reservado ninguna cita.</p>
           <button type="button" class="btn btn--ghost" id="new-booking">Agendar otra cita</button>
         </div>
       </section>
@@ -110,7 +118,7 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <span>© <span id="year"></span> Sonrisa Imperial</span>
+      <span>© <span id="year"></span> Sonrisa Imperial · Clínica ficticia, proyecto de demostración de <a href="https://paoalbandata.github.io/">Paola Alban</a> · <a href="https://paoalbandata.github.io/privacidad/">Privacidad</a> · <a href="https://paoalbandata.github.io/cookies/">Cookies</a></span>
       <span>Av. Principal 123 · <a href="tel:+000000000">+00 000 000 000</a></span>
     </div>
   </footer>

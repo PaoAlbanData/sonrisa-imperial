@@ -2,12 +2,15 @@
 
 Landing page minimalista para una clínica dental, con un único objetivo: que el paciente agende una cita.
 
+**Proyecto ficticio de demostración.** Sonrisa Imperial no es una clínica real. El formulario valida los datos y muestra la confirmación, pero no envía ni guarda ninguna información.
+
 **Demo:** https://paoalbandata.github.io/sonrisa-imperial/
 
 ## Qué incluye
 
 - Formulario de cita con validación (campos obligatorios, sin fechas pasadas ni domingos).
-- Envío de las solicitudes por correo mediante [FormSubmit](https://formsubmit.co).
+- Envío simulado: no se transmite ningún dato, para no recoger información personal ni de salud de visitantes reales.
+- Aviso visible en toda la página de que se trata de una clínica ficticia.
 - Diseño responsive para móvil y escritorio.
 
 ## Tecnologías

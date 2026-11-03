@@ -216,3 +216,11 @@ input:focus, select:focus {
   .header .btn--ghost { padding: 8px 16px; font-size: 0.85rem; }
   .logo { font-size: 1.3rem; }
 }
+
+/* Aviso de proyecto ficticio */
+.demo-banner { background: #b3261e; color: #fff; padding: 18px 0; }
+.demo-banner__inner { display: flex; flex-direction: column; gap: 6px; }
+.demo-banner__title { margin: 0; font-size: clamp(1.25rem, 3.5vw, 1.75rem); font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; }
+.demo-banner__text { margin: 0; font-size: 1.05rem; line-height: 1.5; max-width: 70ch; }
+.demo-banner__link { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; }
+.demo-note { margin: 0 0 16px; padding: 10px 12px; border-radius: 8px; background: #fde8e6; color: #8c1d18; font-size: 0.92rem; font-weight: 500; }
