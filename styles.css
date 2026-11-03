@@ -1,3 +1,17 @@
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter.woff") format("woff");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond.woff") format("woff");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
 :root {
   --navy: #14213d;
   --navy-soft: #2b3a5c;
