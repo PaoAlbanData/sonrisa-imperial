@@ -4,6 +4,8 @@ Landing page minimalista para una clínica dental, con un único objetivo: que e
 
 **Proyecto ficticio de demostración.** Sonrisa Imperial no es una clínica real. El formulario valida los datos y muestra la confirmación, pero no envía ni guarda ninguna información.
 
+Proyecto realizado siguiendo las indicaciones de un tutorial de YouTube, como práctica de desarrollo web.
+
 **Demo:** https://paoalbandata.github.io/sonrisa-imperial/
 
 ## Qué incluye
